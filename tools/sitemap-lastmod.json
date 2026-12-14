@@ -1,0 +1,250 @@
+{
+ "landing.html": {
+  "sidik": "217de6f2d8c9cdce",
+  "lastmod": "2026-11-04"
+ },
+ "en/index.html": {
+  "sidik": "b3237e1541a451a5",
+  "lastmod": "2026-11-04"
+ },
+ "ms/index.html": {
+  "sidik": "ef43f2117759351e",
+  "lastmod": "2026-11-04"
+ },
+ "jv/index.html": {
+  "sidik": "8e6243db7360e2fc",
+  "lastmod": "2026-11-04"
+ },
+ "su/index.html": {
+  "sidik": "ac468f94eddf06d8",
+  "lastmod": "2026-11-04"
+ },
+ "zh/index.html": {
+  "sidik": "bad6de012f773dbe",
+  "lastmod": "2026-11-04"
+ },
+ "ja/index.html": {
+  "sidik": "5f7443bb7f407d15",
+  "lastmod": "2026-11-04"
+ },
+ "jelajahi.html": {
+  "sidik": "9962762536d5d7f6",
+  "lastmod": "2026-11-04"
+ },
+ "tentang.html": {
+  "sidik": "bd1bcf3a66a8ef7a",
+  "lastmod": "2026-11-04"
+ },
+ "pusat-bantuan.html": {
+  "sidik": "f9af39e98054b8ae",
+  "lastmod": "2026-11-04"
+ },
+ "login.html": {
+  "sidik": "292c66182143c119",
+  "lastmod": "2026-11-04"
+ },
+ "daftar.html": {
+  "sidik": "a0cb2d6a6dacba3d",
+  "lastmod": "2026-11-04"
+ },
+ "aturan.html": {
+  "sidik": "0e69bd233956894f",
+  "lastmod": "2026-11-04"
+ },
+ "kebijakan-privasi.html": {
+  "sidik": "9e373545e8b20d80",
+  "lastmod": "2026-11-04"
+ },
+ "ketentuan-layanan.html": {
+  "sidik": "3a0f380ce8ad061f",
+  "lastmod": "2026-11-04"
+ },
+ "es/index.html": {
+  "sidik": "bd0e4e7090e75513",
+  "lastmod": "2026-11-04"
+ },
+ "fr/index.html": {
+  "sidik": "f003870b4022ffd6",
+  "lastmod": "2026-11-04"
+ },
+ "hi/index.html": {
+  "sidik": "7936c5998a66999f",
+  "lastmod": "2026-11-04"
+ },
+ "ar/index.html": {
+  "sidik": "a7882c98c7643156",
+  "lastmod": "2026-11-04"
+ },
+ "tempat-curhat-tanpa-algoritma.html": {
+  "sidik": "0cc92d8538ab1c52",
+  "lastmod": "2026-11-04"
+ },
+ "proses-membangun-jurkon.html": {
+  "sidik": "033dbde7b627f177",
+  "lastmod": "2026-11-04"
+ },
+ "en/about.html": {
+  "sidik": "ae347fef351884b8",
+  "lastmod": "2026-11-04"
+ },
+ "ms/about.html": {
+  "sidik": "0c037f799421df1c",
+  "lastmod": "2026-11-04"
+ },
+ "jv/about.html": {
+  "sidik": "e84c3ea241e2ab9e",
+  "lastmod": "2026-11-04"
+ },
+ "su/about.html": {
+  "sidik": "c40de2e4d4200a66",
+  "lastmod": "2026-11-04"
+ },
+ "zh/about.html": {
+  "sidik": "8e75093ddd716e1e",
+  "lastmod": "2026-11-04"
+ },
+ "ja/about.html": {
+  "sidik": "d828ff9eccadd69e",
+  "lastmod": "2026-11-04"
+ },
+ "en/privacy.html": {
+  "sidik": "d2cc2e9db642cce6",
+  "lastmod": "2026-11-04"
+ },
+ "ms/privacy.html": {
+  "sidik": "616810b1cf30b608",
+  "lastmod": "2026-11-04"
+ },
+ "jv/privacy.html": {
+  "sidik": "781092ef9690662c",
+  "lastmod": "2026-11-04"
+ },
+ "su/privacy.html": {
+  "sidik": "6ffc1fd9d9f3080b",
+  "lastmod": "2026-11-04"
+ },
+ "zh/privacy.html": {
+  "sidik": "08b94e7694625507",
+  "lastmod": "2026-11-04"
+ },
+ "ja/privacy.html": {
+  "sidik": "423f6b26b714c7d6",
+  "lastmod": "2026-11-04"
+ },
+ "en/rules.html": {
+  "sidik": "3d95805ed5e8b18e",
+  "lastmod": "2026-11-04"
+ },
+ "ms/rules.html": {
+  "sidik": "ac58c552aefbe9eb",
+  "lastmod": "2026-11-04"
+ },
+ "jv/rules.html": {
+  "sidik": "5ebe51c45e6b6488",
+  "lastmod": "2026-11-04"
+ },
+ "su/rules.html": {
+  "sidik": "8bd04e5fcb6fc643",
+  "lastmod": "2026-11-04"
+ },
+ "zh/rules.html": {
+  "sidik": "9e8f471f1bad24d2",
+  "lastmod": "2026-11-04"
+ },
+ "ja/rules.html": {
+  "sidik": "a82c751be7a30188",
+  "lastmod": "2026-11-04"
+ },
+ "en/help.html": {
+  "sidik": "95212f32b8745eb7",
+  "lastmod": "2026-11-04"
+ },
+ "ms/help.html": {
+  "sidik": "2dbd8410404688a0",
+  "lastmod": "2026-11-04"
+ },
+ "jv/help.html": {
+  "sidik": "5a7b5ac211c01a4f",
+  "lastmod": "2026-11-04"
+ },
+ "su/help.html": {
+  "sidik": "63597eebe2763e4b",
+  "lastmod": "2026-11-04"
+ },
+ "zh/help.html": {
+  "sidik": "2d0f233f3687ee8a",
+  "lastmod": "2026-11-04"
+ },
+ "ja/help.html": {
+  "sidik": "32c93bdcd6d6dbc5",
+  "lastmod": "2026-11-04"
+ },
+ "en/terms.html": {
+  "sidik": "93f92de287429f3d",
+  "lastmod": "2026-11-04"
+ },
+ "ms/terms.html": {
+  "sidik": "2e26aebd77304868",
+  "lastmod": "2026-11-04"
+ },
+ "jv/terms.html": {
+  "sidik": "02c5a55ca0ff61ac",
+  "lastmod": "2026-11-04"
+ },
+ "su/terms.html": {
+  "sidik": "b309e23e9671af35",
+  "lastmod": "2026-11-04"
+ },
+ "zh/terms.html": {
+  "sidik": "2fec82f3567eccdf",
+  "lastmod": "2026-11-04"
+ },
+ "ja/terms.html": {
+  "sidik": "308d6fbed63e66c0",
+  "lastmod": "2026-11-04"
+ },
+ "ko/index.html": {
+  "sidik": "556cbdd633b01943",
+  "lastmod": "2026-11-04"
+ },
+ "ko/about.html": {
+  "sidik": "cfe4c88c1e11a9aa",
+  "lastmod": "2026-11-04"
+ },
+ "hi/about.html": {
+  "sidik": "6543a8384f3716a6",
+  "lastmod": "2026-11-04"
+ },
+ "ko/privacy.html": {
+  "sidik": "1f71541ad6db17ec",
+  "lastmod": "2026-11-04"
+ },
+ "hi/privacy.html": {
+  "sidik": "ffbd002d668b913d",
+  "lastmod": "2026-11-04"
+ },
+ "ko/rules.html": {
+  "sidik": "e036424de816ba05",
+  "lastmod": "2026-11-04"
+ },
+ "hi/rules.html": {
+  "sidik": "ebb0763dc75a7e89",
+  "lastmod": "2026-11-04"
+ },
+ "ko/help.html": {
+  "sidik": "36c0dfd190c1374e",
+  "lastmod": "2026-11-04"
+ },
+ "hi/help.html": {
+  "sidik": "e2aabc71ddd14357",
+  "lastmod": "2026-11-04"
+ },
+ "ko/terms.html": {
+  "sidik": "ea45914b7336c6d6",
+  "lastmod": "2026-11-04"
+ },
+ "hi/terms.html": {
+  "sidik": "c90066d56e84aabc",
+  "lastmod": "2026-11-04"
+ }
+}

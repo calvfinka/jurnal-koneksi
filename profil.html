@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tpgxwybhhdnclsnkmjpx.supabase.co; media-src 'self' blob: https://tpgxwybhhdnclsnkmjpx.supabase.co; connect-src 'self' https://tpgxwybhhdnclsnkmjpx.supabase.co wss://tpgxwybhhdnclsnkmjpx.supabase.co; frame-src 'none'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script src="js/keamanan.js"></script><script src="js/url-bersih.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://tpgxwybhhdnclsnkmjpx.supabase.co" crossorigin><link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<script src="js/bahasa-muat.js"></script><script src="js/i18n.js"></script>
+<script src="js/tema.js"></script>
+<link rel="stylesheet" href="css/style.css">
+<meta name="robots" content="noindex">
+<title data-i-doc="nav.profil">Profil · Jurnal Koneksi</title></head><body data-tab="profil">
+<main><h1 id="judul" class="vh" data-i="ui1.judulProfil">Profil</h1>
+<div id="atas"><div class="profil-atas skel"><div class="kartu-kepala"><span class="avatar" style="width:88px;height:88px"></span><div style="flex:1"><div class="garis-skel" style="width:60%"></div><div class="garis-skel" style="width:35%"></div></div></div><div class="garis-skel" style="width:90%;margin-top:18px"></div><div class="garis-skel" style="width:70%"></div></div></div>
+<div class="tab-profil" id="tabProfil" role="tablist" aria-label="Isi profil" data-i-aria="pf.tabAria" hidden>
+<button type="button" role="tab" id="tp-catatan" data-tp="catatan" aria-selected="true" aria-controls="daftar" data-i="pf.tabCatatan">Catatan</button>
+<button type="button" role="tab" id="tp-balasan" data-tp="balasan" aria-selected="false" aria-controls="daftar" tabindex="-1" data-i="pf.tabBalasan">Balasan</button>
+<button type="button" role="tab" id="tp-ulang" data-tp="ulang" aria-selected="false" aria-controls="daftar" tabindex="-1" data-i="pf.tabUlang">Repost</button>
+<button type="button" role="tab" id="tp-suka" data-tp="suka" aria-selected="false" aria-controls="daftar" tabindex="-1" data-i="pf.tabSuka">Menyukai</button>
+<button type="button" role="tab" id="tp-kapsul" data-tp="kapsul" aria-selected="false" aria-controls="daftar" tabindex="-1" data-i="pf.tabKapsul" hidden>Kapsul</button>
+</div>
+<div id="sematan"></div>
+<div id="daftar" role="tabpanel" aria-labelledby="tp-catatan"></div></main>
+<dialog id="lembarPengaturan" class="lembar lembar-set" aria-labelledby="jPengaturan">
+<div class="lembar-kepala"><div class="set-judul"><button class="ikon-btn" id="setKembali" type="button" aria-label="Kembali" data-i-aria="set.kembali" hidden><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><h2 id="jPengaturan" tabindex="-1" data-i="pf.pengaturan">Pengaturan</h2></div><button class="ikon-btn" id="tutupPengaturan" aria-label="Tutup" data-i-aria="umum.tutup"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+<div class="set-badan">
+<div class="set-pane" data-pane="beranda">
+<nav class="set-menu" aria-label="Pengaturan" data-i-aria="pf.pengaturan">
+<button type="button" class="set-baris" data-ke="tampilan"><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="bg" d="M12 3.5a8.5 8.5 0 0 1 0 17z"/><circle class="sp" cx="8.2" cy="12" r="1.3"/></svg></span><span class="tk"><b data-i="set.katTampilan"></b><small data-i="set.katTampilanSub"></small></span><svg class="set-panah" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+<button type="button" class="set-baris" data-ke="keamanan"><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="dl" d="M12 3.2l7.5 2.8v5.6c0 4.5-3.1 7.6-7.5 9.2-4.4-1.6-7.5-4.7-7.5-9.2V6z"/><circle class="sp" cx="12" cy="10.6" r="1.6"/><path d="M12 12.8v2.8"/></svg></span><span class="tk"><b data-i="set.katKeamanan"></b><small data-i="set.katKeamananSub"></small></span><svg class="set-panah" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+<button type="button" class="set-baris" data-ke="privasi" id="menuPrivasi"><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5c2.5 2.3 3.5 5.3 3.5 8.5s-1 6.2-3.5 8.5c-2.5-2.3-3.5-5.3-3.5-8.5s1-6.2 3.5-8.5z"/><path d="M3.5 12h5M15.5 12h5"/><circle class="sp" cx="12" cy="12" r="1.4"/></svg></span><span class="tk"><b data-i="set.katPrivasi"></b><small data-i="set.katPrivasiSub"></small></span><svg class="set-panah" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+<button type="button" class="set-baris" data-ke="data"><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="dl" d="M4.5 6c0-1.7 3.4-3 7.5-3s7.5 1.3 7.5 3-3.4 3-7.5 3-7.5-1.3-7.5-3z"/><path d="M4.5 6v12c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3V6"/><path d="M4.5 12c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3"/><circle class="sp" cx="16.2" cy="18" r="1"/></svg></span><span class="tk"><b data-i="set.katData"></b><small data-i="set.katDataSub"></small></span><svg class="set-panah" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+<button type="button" class="set-baris" data-ke="info"><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true"><circle class="dl" cx="12" cy="12" r="8.5"/><path d="M12 11.5v5"/><circle class="sp" cx="12" cy="8" r="1.2"/></svg></span><span class="tk"><b data-i="set.info"></b><small data-i="set.katInfoSub"></small></span><svg class="set-panah" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+<a class="set-baris" id="linkAdmin" href="/murthehelp/031411" hidden><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="dl" d="M12 3.2l7.5 2.8v5.6c0 4.5-3.1 7.6-7.5 9.2-4.4-1.6-7.5-4.7-7.5-9.2V6z"/><circle class="sp" cx="12" cy="9.6" r="1.8"/><path d="M8.8 16c.5-1.8 1.8-2.8 3.2-2.8s2.7 1 3.2 2.8"/></svg></span><span class="tk"><b data-i="ak.admin">Panel admin</b></span><svg class="set-panah" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+</nav>
+<div class="set-keluar"><button class="btn garis penuh" id="logout"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4H6.5A1.5 1.5 0 0 0 5 5.5v13A1.5 1.5 0 0 0 6.5 20H10"/><path d="M14 8l4 4-4 4"/><path d="M18 12H11"/><circle class="sp" cx="9" cy="12" r="1.4"/></svg><span data-i="set.keluar">Keluar</span></button></div>
+<p class="hitung set-versi" id="versi">Versi 1.0.0</p>
+</div>
+<div class="set-pane" data-pane="tampilan" hidden>
+<section id="tema" class="set-grup" hidden></section>
+<section id="bahasa" class="set-grup"></section>
+</div>
+<div class="set-pane" data-pane="keamanan" hidden>
+<section id="kmEmail" class="set-grup set-email"></section>
+<section id="kmSandi" class="set-grup set-sandi"></section>
+<section id="kmSesi" class="set-grup set-sesi"></section>
+</div>
+<div class="set-pane" data-pane="privasi" hidden>
+<section id="pvProfil" class="set-grup set-privasi"></section>
+</div>
+<div class="set-pane" data-pane="data" hidden>
+<section id="dpData" class="set-grup set-data"></section>
+<section id="dpBahaya" class="set-grup zona-bahaya"></section>
+</div>
+<div class="set-pane" data-pane="info" hidden>
+<section class="set-grup set-info"><h3 data-i="set.info">Informasi</h3>
+<ul class="info-daftar">
+<li><a href="kebijakan-privasi"><svg class="set-ikon" viewBox="0 0 24 24" aria-hidden="true"><path class="dl" d="M12 3.2l7.5 2.8v5.6c0 4.5-3.1 7.6-7.5 9.2-4.4-1.6-7.5-4.7-7.5-9.2V6z"/><circle class="sp" cx="12" cy="10.6" r="1.6"/><path d="M12 12.8v2.8"/></svg><span data-i="set.privasi">Kebijakan privasi</span><svg class="set-panah" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></li>
+<li><a href="ketentuan-layanan"><svg class="set-ikon" viewBox="0 0 24 24" aria-hidden="true"><path class="dl" d="M14 3.5H7.5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V8z"/><path d="M14 3.5V8h4.5"/><path d="M9 13.5h6M9 17h4"/><circle class="sp" cx="9.3" cy="9.8" r="1"/></svg><span data-i="set.ketentuan">Ketentuan layanan</span><svg class="set-panah" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></li>
+<li><a href="aturan"><svg class="set-ikon" viewBox="0 0 24 24" aria-hidden="true"><circle class="sp" cx="5" cy="6.5" r="1.4"/><circle class="sp" cx="5" cy="12" r="1.4"/><circle class="sp" cx="5" cy="17.5" r="1.4"/><path d="M9.5 6.5H20M9.5 12H20M9.5 17.5H20"/></svg><span data-i="set.aturan">Aturan penggunaan</span><svg class="set-panah" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></li>
+<li><a href="pusat-bantuan"><svg class="set-ikon" viewBox="0 0 24 24" aria-hidden="true"><circle class="dl" cx="12" cy="12" r="8.5"/><path d="M9.6 9.5a2.5 2.5 0 1 1 3.6 2.2c-.8.5-1.2 1-1.2 1.8"/><circle class="sp" cx="12" cy="16.6" r="1.1"/></svg><span data-i="set.bantuan">Pusat bantuan</span><svg class="set-panah" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></li>
+<li><a href="tentang"><svg class="set-ikon" viewBox="0 0 24 24" aria-hidden="true"><circle class="dl" cx="12" cy="12" r="8.5"/><path d="M12 11.5v5"/><circle class="sp" cx="12" cy="8" r="1.2"/></svg><span data-i="set.tentang">Tentang Jurnal Koneksi</span><svg class="set-panah" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></li>
+</ul>
+<p class="hitung" data-i="set.catatanBahasa">Halaman informasi mengikuti bahasa tampilan. Bila terjemahan berbeda, versi Bahasa Indonesia yang berlaku.</p></section>
+</div>
+</div>
+</dialog>
+<dialog id="lembarBrankas" class="lembar lembar-bk" aria-labelledby="jBrankas">
+<div class="lembar-kepala"><h2 id="jBrankas" data-i="bk.judul">Brankas</h2><button class="ikon-btn" id="tutupBrankas" aria-label="Tutup" data-i-aria="umum.tutup"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+<div class="bk-badan" id="bkIsi"></div>
+</dialog>
+<dialog id="lembarPenerjemah" class="lembar lembar-pn" aria-labelledby="jPenerjemah">
+<div class="lembar-kepala"><h2 id="jPenerjemah" data-i="pn.judul">Penerjemah</h2><button class="ikon-btn" id="tutupPenerjemah" aria-label="Tutup" data-i-aria="umum.tutup"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+<div class="pn-badan" id="pnIsi"></div>
+</dialog>
+<a class="fab" href="post" aria-label="Tulis" data-i-aria="nav.tulis">+</a>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" integrity="sha384-0w2KAL2YHP6wKOkUDzkCDGgVvfmHnj02DHeQ6XcHOgTfFsGyonKOpShMH1x6nk9o" crossorigin="anonymous"></script>
+<script src="js/supabase.js"></script>
+<script src="js/avatar.js"></script><script src="js/ui.js"></script>
+<script src="js/pertanyaan.js"></script>
+<script src="js/filter-data.js"></script>
+<script src="js/filter.js"></script>
+<script src="js/data.js"></script>
+<script src="js/publik.js"></script>
+<script src="js/kartu.js"></script>
+<script src="js/brankas.js"></script>
+<script src="js/penerjemah.js"></script>
+<script src="js/sesi.js"></script>
+<script src="js/privasi.js"></script>
+<script src="js/pengaturan.js"></script>
+<script src="js/profil-ekstra.js"></script>
+<script src="js/profil.js"></script>
+<script src="js/akun.js"></script>
+<script src="js/notif.js"></script>
+<script src="js/nav.js"></script></body></html>
